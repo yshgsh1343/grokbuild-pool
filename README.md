@@ -1,3 +1,5 @@
+
+
 > [!WARNING]
 > ## 免责声明
 >
@@ -92,7 +94,7 @@ docker compose -f docker-compose.sqlite.yml up -d --build
 export ADMIN_KEY="$(openssl rand -hex 24)"
 docker compose -f docker-compose.sqlite.yml up -d --build
 
-# 或本地二进制（需本机 Go 1.26+、Node/pnpm 以构建管理台）
+# 或本地二进制（需本机 Go 1.22+、Node/pnpm 以构建管理台）
 # make build
 # bin/pool-proxy -config config.example.yaml
 ```
@@ -359,7 +361,7 @@ score = w_priority * priority
 ### 9. 导入（imports）
 
 | YAML 键 | 管理台 JSON | 默认 | 生效方式 | 说明 |
-|---|---|---:|---|---|
+|---|---|---|---|---|
 | `imports.enabled` | `import_enabled` | `true` | 热更 | 总开关 |
 | `imports.max_upload_bytes` | `import_max_upload_bytes` | `0` | 热更 | `0` = 不限体积 |
 | `imports.max_request_bytes` | — | `0` | 启动 / 对齐 | `0` = 不限 |
